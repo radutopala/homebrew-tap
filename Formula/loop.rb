@@ -5,21 +5,21 @@
 class Loop < Formula
   desc "Discord bot powered by Claude that runs AI agents in Docker containers"
   homepage "https://github.com/radutopala/loop"
-  version "2026.12.2"
+  version "2026.12.3"
   license "GPL-3.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/radutopala/loop/releases/download/v2026.12.2/loop_2026.12.2_darwin_amd64.tar.gz"
-      sha256 "a96292ae59bde3fc25be2e5a055c348456a785a0b8349d4d0acd514b5e383253"
+      url "https://github.com/radutopala/loop/releases/download/v2026.12.3/loop_2026.12.3_darwin_amd64.tar.gz"
+      sha256 "b1f662cd50a92c30fd2c69d962c70a510a050a87a1261bce46bfe2a35dd5c953"
 
       define_method(:install) do
         bin.install "loop"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/radutopala/loop/releases/download/v2026.12.2/loop_2026.12.2_darwin_arm64.tar.gz"
-      sha256 "824f785329e91123920257e10bb9e5d15fa7a28217f3c5620b21248306d41333"
+      url "https://github.com/radutopala/loop/releases/download/v2026.12.3/loop_2026.12.3_darwin_arm64.tar.gz"
+      sha256 "84531602a94b29da71c98c4bb07b5c20150b8c5653bca7a3382627022c484b1b"
 
       define_method(:install) do
         bin.install "loop"
@@ -29,15 +29,15 @@ class Loop < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/radutopala/loop/releases/download/v2026.12.2/loop_2026.12.2_linux_amd64.tar.gz"
-      sha256 "ef86b2d3c865edfca979f72c2a48e3d5d7534780ea44dec4522c13fae853f190"
+      url "https://github.com/radutopala/loop/releases/download/v2026.12.3/loop_2026.12.3_linux_amd64.tar.gz"
+      sha256 "4195cf320fcba0a25ff178fdb687672a91d7ecd331e6d05115bb17912bf289c0"
       define_method(:install) do
         bin.install "loop"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/radutopala/loop/releases/download/v2026.12.2/loop_2026.12.2_linux_arm64.tar.gz"
-      sha256 "a0612d1e433a1ba9c4e4af825984a570d39ba4dbf7644cc6afd30413333a83c5"
+      url "https://github.com/radutopala/loop/releases/download/v2026.12.3/loop_2026.12.3_linux_arm64.tar.gz"
+      sha256 "e9d0dc6b1b42ab6e64877417365e7ac839292652eabea63dd8853c2f50b08a65"
       define_method(:install) do
         bin.install "loop"
       end
